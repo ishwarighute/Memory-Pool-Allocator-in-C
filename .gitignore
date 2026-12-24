@@ -1,0 +1,17 @@
+# Object files
+*.o
+*.obj
+
+# Executable files
+*.exe
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
